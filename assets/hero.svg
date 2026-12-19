@@ -1,0 +1,144 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Yii1337 GitHub Profile Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 60) rotate(25) scale(460 260)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowIndigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 255) rotate(-20) scale(440 240)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#818CF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="titleGrad" x1="60" y1="100" x2="430" y2="165" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#A5B4FC"/>
+    </linearGradient>
+
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#34D399" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="cardBorder" x1="740" y1="68" x2="1144" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#334155" fill-opacity="0.5"/>
+    </pattern>
+
+    <clipPath id="panelClip">
+      <rect x="0" y="0" width="1200" height="300" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes floatGlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .pulse { animation: pulseDot 2.4s ease-in-out infinite; }
+    .cursor { animation: blinkCursor 1.1s step-end infinite; }
+    .float-card { animation: floatGlow 5.5s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#panelClip)">
+    <!-- Base obsidian canvas -->
+    <rect width="1200" height="300" fill="url(#bgGrad)"/>
+    <rect width="1200" height="300" fill="url(#dotGrid)"/>
+    <rect width="1200" height="300" fill="url(#glowCyan)"/>
+    <rect width="1200" height="300" fill="url(#glowIndigo)"/>
+
+    <!-- Subtle circuit lines -->
+    <path d="M0 54 H1200" stroke="#1E293B" stroke-width="1"/>
+    <path d="M688 54 V300" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 6" stroke-opacity="0.6"/>
+    <path d="M56 266 H640 L664 242 H708" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.22" fill="none"/>
+    <circle cx="708" cy="242" r="2.5" fill="#38BDF8" fill-opacity="0.5"/>
+
+    <!-- Top HUD bar -->
+    <g>
+      <rect x="44" y="16" width="212" height="24" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="60" cy="28" r="4" fill="#34D399" class="pulse"/>
+      <text x="72" y="32" class="mono" font-size="11" font-weight="600" fill="#94A3B8" letter-spacing="0.8">ONLINE // TAIPEI, TW</text>
+
+      <text x="1156" y="32" text-anchor="end" class="mono" font-size="11" fill="#64748B" letter-spacing="1.2">SYS.PROFILE // @yihow1337</text>
+    </g>
+
+    <!-- Left Hero Identity -->
+    <g>
+      <text x="56" y="96" class="mono" font-size="13" font-weight="600" fill="#38BDF8" letter-spacing="1.6">&gt; HELLO_WORLD :: DEVELOPER &amp; RESEARCHER</text>
+
+      <text x="54" y="164" class="sans" font-size="68" font-weight="800" fill="url(#titleGrad)" letter-spacing="-1.8">Yii1337</text>
+
+      <text x="56" y="198" class="sans" font-size="19" font-weight="500" fill="#CBD5E1" letter-spacing="0.2">AI Systems  ·  Applied Cryptography  ·  Security Research</text>
+
+      <!-- Domain Chips -->
+      <g transform="translate(56, 218)">
+        <rect x="0" y="0" width="118" height="28" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+        <circle cx="14" cy="14" r="3" fill="#38BDF8"/>
+        <text x="25" y="18" class="mono" font-size="11.5" fill="#E2E8F0">CS @ NTUT</text>
+
+        <rect x="128" y="0" width="184" height="28" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+        <circle cx="142" cy="14" r="3" fill="#818CF8"/>
+        <text x="153" y="18" class="mono" font-size="11.5" fill="#E2E8F0">Hybrid IR &amp; Agents</text>
+
+        <rect x="322" y="0" width="170" height="28" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+        <circle cx="336" cy="14" r="3" fill="#34D399"/>
+        <text x="347" y="18" class="mono" font-size="11.5" fill="#E2E8F0">CKKS &amp; Crypto AML</text>
+      </g>
+    </g>
+
+    <!-- Right HUD Terminal Card -->
+    <g class="float-card">
+      <rect x="738" y="76" width="414" height="196" rx="12" fill="#0A101E" fill-opacity="0.92" stroke="url(#cardBorder)" stroke-width="1.2"/>
+      <!-- Terminal Titlebar -->
+      <path d="M739 106 H1151" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="758" cy="91" r="4.5" fill="#EF4444" fill-opacity="0.8"/>
+      <circle cx="774" cy="91" r="4.5" fill="#F59E0B" fill-opacity="0.8"/>
+      <circle cx="790" cy="91" r="4.5" fill="#10B981" fill-opacity="0.8"/>
+      <text x="1136" y="95" text-anchor="end" class="mono" font-size="11" fill="#64748B">profile.config.ts</text>
+
+      <!-- Code Readout -->
+      <g class="mono" font-size="12.5">
+        <text x="758" y="132"><tspan fill="#818CF8">const</tspan> <tspan fill="#E2E8F0">engineer</tspan> <tspan fill="#64748B">=</tspan> <tspan fill="#38BDF8">{</tspan></text>
+        <text x="774" y="156"><tspan fill="#94A3B8">focus:</tspan>  <tspan fill="#34D399">["Hybrid IR", "AI Agents"]</tspan><tspan fill="#64748B">,</tspan></text>
+        <text x="774" y="180"><tspan fill="#94A3B8">crypto:</tspan> <tspan fill="#34D399">"CKKS HE · On-Chain AML"</tspan><tspan fill="#64748B">,</tspan></text>
+        <text x="774" y="204"><tspan fill="#94A3B8">stack:</tspan>  <tspan fill="#38BDF8">["Python", "TS", "C++", "Go"]</tspan><tspan fill="#64748B">,</tspan></text>
+        <text x="774" y="228"><tspan fill="#94A3B8">status:</tspan> <tspan fill="#FBBF24">"shipping_systems()"</tspan></text>
+        <text x="758" y="252"><tspan fill="#38BDF8">}</tspan><tspan fill="#64748B">;</tspan></text>
+        <rect x="778" y="241" width="7" height="13" rx="1" fill="#38BDF8" class="cursor"/>
+      </g>
+    </g>
+
+    <!-- Bottom Neon Accent Edge -->
+    <rect x="0" y="297" width="1200" height="3" fill="url(#accentLine)"/>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="15.5" stroke="#1E293B" stroke-width="1.5"/>
+</svg>
