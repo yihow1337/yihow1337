@@ -9,12 +9,6 @@
 </div>
 
 <div align="center">
-  <a href="https://476124.xyz">
-    <img src="https://img.shields.io/badge/ChainWarden-476124.xyz-0F172A?style=for-the-badge&logo=cloudflare&logoColor=38BDF8&labelColor=0B1120" alt="ChainWarden Website" />
-  </a>
-  <a href="https://crypto-aml-agent.vercel.app">
-    <img src="https://img.shields.io/badge/Crypto_AML_Agent-Live_Demo-0F172A?style=for-the-badge&logo=vercel&logoColor=818CF8&labelColor=0B1120" alt="Crypto AML Agent Demo" />
-  </a>
   <a href="https://github.com/yihow1337?tab=repositories">
     <img src="https://img.shields.io/badge/GitHub-@yihow1337-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B1120" alt="GitHub Profile" />
   </a>
